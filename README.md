@@ -1,4 +1,3 @@
-```markdown
 # 🌤️ WeatherNow
 
 A sleek, responsive weather application built with modern web technologies. Get real-time weather data and beautiful 7-day forecasts powered by the free Open-Meteo API.
@@ -165,7 +164,7 @@ WeatherNow/
 ├── index.html
 ├── style.css
 └── script.js
-```
+
 
 ---
 
