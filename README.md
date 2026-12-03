@@ -23,10 +23,10 @@ A sleek, responsive weather application built with modern web technologies. Get 
 ## 📱 Mobile Design
 
 ### Metric Units (Celsius & km/h)
-![Mobile - Metric Units](./design/mobile-metric.png)
+![Mobile - Metric Units](./design/mobile-design-metric.jpg)
 
 ### Imperial Units (Fahrenheit & mph)
-![Mobile - Imperial Units](./design/mobile-imperial.png)
+![Mobile - Imperial Units](./design/mobile-design-imperial.jpg)
 
 ---
 
@@ -34,11 +34,11 @@ A sleek, responsive weather application built with modern web technologies. Get 
 
 ### Main View - Metric Units
 Displays weather with Celsius temperatures and metric measurements
-![Desktop - Metric Units](./design/desktop-metric.png)
+![Desktop - Metric Units](./design/desktop-design-metric.jpg)
 
 ### Main View - Imperial Units
 Same layout showing Fahrenheit temperatures and imperial measurements
-![Desktop - Imperial Units](./design/desktop-imperial.png)
+![Desktop - Imperial Units](./design/desktop-design-imperial.jpg)
 
 ---
 
@@ -50,11 +50,11 @@ Users can switch between different measurement units
 
 ### Units Menu - Expanded
 Full dropdown showing all unit options with checkmarks
-![Desktop - Units Menu Expanded](./design/desktop-units-menu-expanded.png)
+![Desktop - Units Menu Expanded](./design/dropdown-state.jpg)
 
 ### Units Menu - Hover State
 Visual feedback when hovering over units dropdown
-![Desktop - Units Hover](./design/desktop-units-hover.png)
+![Desktop - Units Hover](./design/hover-state.jpg)
 
 ---
 
@@ -62,19 +62,19 @@ Visual feedback when hovering over units dropdown
 
 ### Loading State
 Animated skeleton screens while fetching weather data
-![Loading State](./design/desktop-loading.png)
+![Loading State](./design/loading-state.jpg)
 
 ### No Search Results
 User-friendly message when location is not found
-![No Results](./design/desktop-no-search-results.png)
+![No Results](./design/no-results-state.jpg)
 
 ### Search in Progress
 Live search suggestions displayed as user types
-![Search Progress](./design/desktop-search-in-progress.png)
+![Search Progress](./design/search-in-progress-state.jpg)
 
 ### Error State
 Connection error handling with retry button
-![Error State](./design/desktop-error.png)
+![Error State](./design/api-error-state.jpg)
 
 ---
 
@@ -165,7 +165,7 @@ WeatherNow/
 ├── style.css
 └── script.js
 
-
+```
 ---
 
 ## 💡 Future Enhancements
@@ -215,6 +215,3 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 <div align="center">
   Made by Filipe Gomes
 </div>
-```
-
-If the filenames in your design folder are different, just let me know and I'll update the paths. The image paths assume they follow a naming pattern like `mobile-metric.png`, `desktop-metric.png`, etc.
